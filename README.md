@@ -175,3 +175,8 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 - **Q：提示值被其他程序修改？** 说明该注册表值在两次操作间被外部改动，按提示选择保留或恢复。
 - **Q：备份文件能删吗？** 删除后将无法保证完整恢复，请保留 `Data` 目录。
 - **Q：能否多台电脑/多个 Windows 账户共用同一个文件夹？** 不建议。`Data` 目录中的快照与配置绑定了首次使用的 Windows 用户（SID），跨账户共用时会因 SID 不匹配而拒绝加载，以避免误用他人快照错误恢复注册表。请为每个账户准备独立文件夹。
+
+---
+
+![FileIconHandler Preview](./截图/1.png)
+![FileIconHandler Preview](./截图/2.png)
